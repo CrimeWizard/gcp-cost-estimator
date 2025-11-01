@@ -1,0 +1,29 @@
+# === Python build/cache ===
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# === Virtual environments ===
+venv/
+.venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# === Credentials & secrets ===
+credentials.json
+*.env
+*.key
+*.pem
+*.log
+
+# === IDE / OS files ===
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# === Byte-compiled temporary stuff ===
+*.so*
